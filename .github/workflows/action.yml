@@ -15,9 +15,9 @@ jobs:
         with:
           token: ${{ secrets.INSIGHTS_TOKEN }}
       - name: Setup Python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v7
         with:
-          python-version: 3.8
+          python-version: '3.12'
       - name: Update Node
         uses: actions/setup-node@v2.1.5
         with:
